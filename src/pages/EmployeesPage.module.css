@@ -1,0 +1,90 @@
+.container {
+  max-width: 860px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.title {
+  color: #1a1a2e;
+  font-size: 1.5rem;
+}
+
+.logoutBtn {
+  padding: 8px 18px;
+  background: #c0392b;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  transition: background 0.2s;
+}
+
+.logoutBtn:hover {
+  background: #a93226;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+}
+
+.table thead tr {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.table td {
+  padding: 10px 16px;
+  border-bottom: 1px solid #eef0f3;
+  color: #444;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+.table tbody tr:hover {
+  background: #eef2ff;
+}
+
+.empty {
+  text-align: center;
+  color: #888;
+  padding: 2rem 0;
+}
+
+.error {
+  color: #c0392b;
+  background: #fdf2f2;
+  border: 1px solid #f5c6c6;
+  border-radius: 4px;
+  padding: 10px 14px;
+}
+
+.loading {
+  color: #555;
+  padding: 1rem 0;
+}
